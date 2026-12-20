@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic is the DEFAULT resource set (Arabic-first). English lives in values-en/. -->
+<resources>
+    <string name="app_name">نِظام</string>
+
+    <string name="accessibility_service_label">حاجز وضع الشحن</string>
+    <string name="accessibility_service_description">يُستخدم فقط لمعرفة التطبيق الذي فُتح خلال أول ٤٠ دقيقة بعد الفجر. لا يقرأ نصوصك ولا يلتقط ضغطات المفاتيح.</string>
+
+    <!-- channels -->
+    <string name="channel_adhan">الأذان</string>
+    <string name="channel_adhan_pre">تنبيه قبل الأذان</string>
+    <string name="channel_ongoing">مؤقّت الكتلة</string>
+    <string name="channel_prompts">تذكيرات النِظام</string>
+    <string name="channel_adhan_gentle">لافتة الأذان أثناء التركيز</string>
+    <string name="channel_charging">وضع الشحن</string>
+
+    <!-- adhan -->
+    <string name="notif_prayer_title">حان وقت صلاة %1$s</string>
+    <string name="notif_prayer_pre_title">بعد قليل: صلاة %1$s</string>
+    <string name="notif_prayer_text">الله أكبر — أوقف ما في يدك وقم إلى الصلاة.</string>
+    <string name="adhan_mid_focus_title">دخل وقت الصلاة</string>
+    <string name="adhan_mid_focus_banner">دخل وقت %1$s — القرار لك: أكمل دقيقتيك أو أخرج للصلاة</string>
+
+    <!-- rhythm prompts -->
+    <string name="prompt_coffee_title">القهوة الآن</string>
+    <string name="prompt_coffee_text">خذ قهوتك في بداية الكتلة، لا بعد الاستيقاظ. الكافيين يحتاج ساعة ليعمل، والكورتيزول لا يحب أن يُقاطع.</string>
+    <string name="prompt_eye_title">اقتراح ٢٠-٢٠-٢٠</string>
+    <string name="prompt_eye_text">إن أردت: انظر إلى نقطة بعيدة (%1$d قدماً) لمدة %2$d ثانية.</string>
+    <string name="prompt_posture_title">افحص وقفتك</string>
+    <string name="prompt_posture_text">قدمان على الأرض · ظهر مستقيم · الشاشة في مستوى العين · مرفقان بزاوية ٩٠°</string>
+    <string name="prompt_big_break_title">اقتراح راحة كبيرة (%1$d دقيقة بلا شاشة)</string>
+    <string name="prompt_big_break_text">اختياري تماماً: إن أردت، قف وامشِ وانظر من النافذة. إن كنت في سياق التركيز فأكمل — لن يُحسب عليك شيء.</string>
+    <string name="prompt_short_break_title">اقتراح راحة %1$d دقائق</string>
+    <string name="prompt_short_break_text">اختياري تماماً: ابعد عن الشاشة قليلاً إن أردت. التركيز مستمر ولا يتوقف إن أكملت.</string>
+    <string name="prompt_cap_title">انتهت الكتلة — سقف ٩٠–١٢٠ دقيقة</string>
+    <string name="prompt_cap_text">المزيد من العمل الآن يُنتج أقل. الكتلة أُغلقت لحماية تركيزك.</string>
+
+    <!-- ongoing notification -->
+    <string name="ongoing_focus">تركيز · %1$d:%2$d</string>
+    <string name="ongoing_short_break">راحة قصيرة · %1$d:%2$d</string>
+    <string name="ongoing_big_break">راحة كبيرة · %1$d:%2$d</string>
+    <string name="ongoing_subtitle">تركيز %1$d من %2$d دقيقة</string>
+    <string name="ongoing_focus_progress">%1$s · %2$d من %3$d دقيقة تركيز</string>
+
+    <!-- charging mode -->
+    <string name="charging_title">وضع الشحن</string>
+    <string name="charging_notification_text">بقي %1$d دقيقة · لا شاشة، لا مهام عقلية.</string>
+    <string name="charging_action_sunlight">ضوء الشمس</string>
+    <string name="charging_action_walk">مشي قصير</string>
+    <string name="charging_action_podcast">بودكاست</string>
+    <string name="charging_action_family">اتصال بالعائلة</string>
+
+
+    <!-- wird -->
+    <string name="channel_wird">تذكيرات الوِرد</string>
+    <string name="wird_reminder_title">وِرد: %1$s</string>
+    <string name="wird_reminder_text_anchored">حان الوقت الذي اخترته لهذا الوِرد.</string>
+    <string name="wird_reminder_text_quota">%1$d من %2$d · بقي %3$d أيام في الدورة.</string>
+    <string name="wird_action_start_now">ابدأ الآن</string>
+
+    <!-- checklists -->
+    <string name="checklist_note_no_auto_complete">تأشير عناصر القائمة لا يُكمل المهمة — قرار إكمالها منفصل بيدك.</string>
+    <string name="checklist_day_title">قوائم التحقق اليومية</string>
+    <string name="checklist_estimate_card_title">التقدير مقابل الفعلي</string>
+    <string name="checklist_estimate_note">معلومة عن تقديرك، لا عنك.</string>
+
+    <!-- import / export -->
+    <string name="import_export_title">الاستيراد والتصدير</string>
+    <string name="import_export_copied">نُسخ إلى الحافظة.</string>
+
+    <!-- week review polish -->
+    <string name="review_export_md">تصدير MD</string>
+    <string name="review_trends_title">مقارنة بالأسبوع الماضي</string>
+    <string name="review_sessions_title">جلسات التركيز</string>
+    <string name="cd_drag_task">مقبض سحب المهمة</string>
+</resources>

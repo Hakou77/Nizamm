@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 27+ variant of Theme.Nizam: identical to res/values/themes.xml plus the
+         display-cutout flag, which does not exist on API 26 (minSdk). -->
+    <style name="Theme.Nizam" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0B1512</item>
+        <item name="android:statusBarColor">#FF0B1512</item>
+        <item name="android:navigationBarColor">#FF0B1512</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

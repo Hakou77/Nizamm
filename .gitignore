@@ -1,0 +1,38 @@
+# Gradle / Kotlin / Android build outputs
+.gradle/
+.kotlin/
+build/
+*/build/
+**/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Machine-specific
+local.properties
+*.hprof
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# Signing / secrets (never commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+signing.properties
+.env
+
+# Outputs that are not sources
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nizam</string>
+
+    <string name="accessibility_service_label">Charging-mode blocker</string>
+    <string name="accessibility_service_description">Used only to know which app was opened during the 40 minutes after Fajr. It does not read your text or capture keystrokes.</string>
+
+    <string name="channel_adhan">Adhan</string>
+    <string name="channel_adhan_pre">Pre-adhan reminder</string>
+    <string name="channel_ongoing">Block timer</string>
+    <string name="channel_prompts">Rhythm prompts</string>
+    <string name="channel_adhan_gentle">Gentle adhan during focus</string>
+    <string name="channel_charging">Charging mode</string>
+
+    <string name="notif_prayer_title">It is time for %1$s</string>
+    <string name="notif_prayer_pre_title">Soon: %1$s</string>
+    <string name="notif_prayer_text">Allahu akbar — stop what you are holding and pray.</string>
+    <string name="adhan_mid_focus_title">Prayer time entered</string>
+    <string name="adhan_mid_focus_banner">%1$s has started — your call: finish your minutes or step out to pray</string>
+
+    <string name="prompt_coffee_title">Coffee now</string>
+    <string name="prompt_coffee_text">Take coffee at the start of the block, not on waking. Caffeine needs an hour and cortisol dislikes interruption.</string>
+    <string name="prompt_eye_title">20-20-20 suggestion</string>
+    <string name="prompt_eye_text">If you like: look at something %1$d feet away for %2$d seconds.</string>
+    <string name="prompt_posture_title">Check your posture</string>
+    <string name="prompt_posture_text">Feet flat · back straight · screen at eye level · elbows at 90°</string>
+    <string name="prompt_big_break_title">Big break suggestion (%1$d min, no screens)</string>
+    <string name="prompt_big_break_text">Entirely optional: if you want, walk and look out of a window. If you are in flow, keep going — nothing is counted against you.</string>
+    <string name="prompt_short_break_title">Break suggestion (%1$d min)</string>
+    <string name="prompt_short_break_text">Entirely optional: step away from the screen if you like. Focus keeps running if you continue.</string>
+    <string name="prompt_cap_title">Block finished — 90–120 minute cap</string>
+    <string name="prompt_cap_text">More work now produces less. The block was stopped.</string>
+
+    <string name="ongoing_focus">Focus · %1$d:%2$d</string>
+    <string name="ongoing_short_break">Short break · %1$d:%2$d</string>
+    <string name="ongoing_big_break">Big break · %1$d:%2$d</string>
+    <string name="ongoing_subtitle">%1$d of %2$d focused minutes</string>
+    <string name="ongoing_focus_progress">%1$s · %2$d of %3$d focused minutes</string>
+
+    <string name="charging_title">Charging mode</string>
+    <string name="charging_notification_text">%1$d minutes left · no screen, no mental tasks.</string>
+    <string name="charging_action_sunlight">Sunlight</string>
+    <string name="charging_action_walk">Short walk</string>
+    <string name="charging_action_podcast">Podcast</string>
+    <string name="charging_action_family">Call family</string>
+
+
+    <!-- wird -->
+    <string name="channel_wird">Wird reminders</string>
+    <string name="wird_reminder_title">Wird: %1$s</string>
+    <string name="wird_reminder_text_anchored">Time for the commitment you scheduled.</string>
+    <string name="wird_reminder_text_quota">%1$d of %2$d · %3$d days left in this cycle.</string>
+    <string name="wird_action_start_now">Start now</string>
+
+    <!-- checklists -->
+    <string name="checklist_note_no_auto_complete">Checking items never completes the task — completing it is your separate decision.</string>
+    <string name="checklist_day_title">Daily checklists</string>
+    <string name="checklist_estimate_card_title">Estimate vs. actual</string>
+    <string name="checklist_estimate_note">Information about your estimate, not about you.</string>
+
+    <!-- import / export -->
+    <string name="import_export_title">Import &amp; Export</string>
+    <string name="import_export_copied">Copied to clipboard.</string>
+
+    <!-- week review polish -->
+    <string name="review_export_md">Export MD</string>
+    <string name="review_trends_title">Compared to last week</string>
+    <string name="review_sessions_title">Focus sessions</string>
+    <string name="cd_drag_task">Task drag handle</string>
+</resources>

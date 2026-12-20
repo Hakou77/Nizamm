@@ -1,0 +1,64 @@
+=== 1. PRAYER ENGINE · Tizi Ouzou (36.7169, 4.0497) · 2026-12-16 ===
+  FAJR        06:17   الفجر
+  SUNRISE     07:50   الشروق
+  DHUHR       12:39   الظهر
+  ASR         15:11   العصر
+  MAGHRIB     17:29   المغرب
+  ISHA        18:57   العشاء
+  MIDNIGHT    23:53   منتصف الليل
+  LAST_THIRD  02:01   الثلث الأخير
+  gaps: FAJR→SUNRISE 93m | SUNRISE→DHUHR 289m | DHUHR→ASR 152m | ASR→MAGHRIB 138m | MAGHRIB→ISHA 88m | ISHA→MIDNIGHT 296m | MIDNIGHT→LAST_THIRD 128m
+
+=== 2. ENERGY PROFILE (prayer-anchored, resolved for this date) ===
+  07:02–10:02  HIGH   ذروة الصباح / Morning peak
+  13:00–15:00  LOW    هبوط ما بعد الظهر / Afternoon dip
+  15:31–17:21  MEDIUM نافذة متوسطة / Moderate window
+  18:14–20:44  HIGH   ذروة المساء / Evening peak
+  20:57–23:27  LOW    الاسترخاء الليلي / Night wind-down
+
+=== 3. CHARGING MODE WINDOW ===
+  window: 06:17 → 06:57 (40 min)
+  com.android.dialer           -> Allow
+  com.instagram.android        -> Block(reasonAr=الشاشة ليست شمساً, reasonEn=A screen is not sunlight, openableAction=SUNLIGHT)
+  com.nizam.app                -> Allow
+  status at 41 min after fajr: FINISHED
+  (reference status enum: ACTIVE etc.)
+
+=== 4. ULTRADIAN ENFORCER · simulated deep-work block (cap 100 min) ===
+  10:50 (T+0m)           FocusStarted — cycle 1
+  10:50 (T+0m)           CoffeeReminderDue — drink it now, not on waking
+  11:10 (T+20m)          PostureCheckDue — 4 posture rules
+  11:15 (T+25m)          ShortBreakStarted — until 11:20
+  11:15 (T+25m)          EyeRuleDue — 20 ft / 20 s
+  11:20 (T+30m)          FocusStarted — cycle 2
+  11:40 (T+50m)          PostureCheckDue — 4 posture rules
+  11:45 (T+55m)          ShortBreakStarted — until 11:50
+  11:45 (T+55m)          EyeRuleDue — 20 ft / 20 s
+  11:50 (T+60m)          FocusStarted — cycle 3
+  12:15 (T+85m)          BigBreakStarted — until 12:33 (no screens)
+  12:33 (T+103m)         BlockCapReached — focus 75 min
+  12:33 (T+103m)         BlockClosed — reason=CAP_REACHED
+  final phase=BLOCK_ENDED focus=75m cap=100m
+  canStartNewDeepBlock now? false (recovery until 12:48 (T+118m))
+
+=== 5. MARKDOWN EXPORT (what the user pastes into Obsidian later) ===
+---
+nizam_schema: 1
+kind: day
+date: 2026-12-16
+timezone: Africa/Algiers
+generated_at: 2026-12-16T10:50+01:00
+---
+
+# نِظام · 2026-12-16
+
+## 09:00–10:40 · عمل عميق (صباح) · HIGH
+- [ ] كتابة الفصل الثالث @HIGH ~50m #كتاب ^nizam-a1b2c3d4
+  > est 50m · actual 62m · Δ+12m
+    - [x] المخطط
+    - [ ] المسودة الأولى
+
+## 📥 مهام غير مجدولة / Inbox
+- [ ] الرد على البريد @LOW ~25m ^nizam-e5f6a7b8
+
+

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Platform themes only: no AppCompat / Material-Components dependency needed,
+         because all UI is Jetpack Compose. -->
+    <style name="Theme.Nizam" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0B1512</item>
+        <item name="android:statusBarColor">#FF0B1512</item>
+        <item name="android:navigationBarColor">#FF0B1512</item>
+        <!-- windowLayoutInDisplayCutoutMode is API 27+; see res/values-v27/themes.xml -->
+    </style>
+
+    <style name="Theme.Nizam.Charging" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0E1B17</item>
+        <item name="android:statusBarColor">#FF0E1B17</item>
+        <item name="android:navigationBarColor">#FF0E1B17</item>
+    </style>
+
+    <style name="Theme.Nizam.Prompt" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0E1B17</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
